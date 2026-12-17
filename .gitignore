@@ -1,0 +1,9 @@
+.envrc
+node_modules
+dist
+reports
+.stryker-tmp
+coverage
+*.local
+.DS_Store
+.tmp/
