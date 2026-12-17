@@ -26,6 +26,8 @@ const engineTestForbiddenPackagesAndScopes = [
   '@emotion',
   'zustand',
   'idb-keyval',
+  'i18next',
+  'react-i18next',
 ];
 
 /** @param {readonly string[]} names @param {string} specifier */

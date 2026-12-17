@@ -4,6 +4,10 @@ A deck builder card game for the browser, built mobile first and installable as 
 progressive web app. The game rules live in `src/engine` as pure, deterministic
 TypeScript; the React interface lives in `src/ui`.
 
+Interface and themed texts live in JSON files named by language tag: interface
+texts in `src/ui/locales`, the game title and term names in `src/pack/locales`.
+A new file adds its language to the game.
+
 ## Scripts
 
 | Script                  | What it does                                                    |

@@ -2,6 +2,7 @@ import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 
 import { App } from './ui/App';
+import { startTranslations } from './ui/i18n/translations';
 
 const container = document.getElementById('root');
 if (container === null) {
@@ -10,6 +11,6 @@ if (container === null) {
 
 createRoot(container).render(
   <StrictMode>
-    <App />
+    <App translations={startTranslations()} />
   </StrictMode>,
 );

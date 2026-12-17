@@ -1,0 +1,25 @@
+{
+  "title": "Cultures",
+  "resource": {
+    "materials": "money",
+    "materials_one": "money",
+    "materials_other": "money",
+    "population": "population",
+    "population_one": "population",
+    "population_other": "population",
+    "progress": "technology",
+    "progress_one": "technology",
+    "progress_other": "technology",
+    "goods": "trade",
+    "goods_one": "trade",
+    "goods_other": "trade"
+  },
+  "state": {
+    "barbarian": "rising",
+    "barbarian_one": "rising",
+    "barbarian_other": "rising",
+    "empire": "golden age",
+    "empire_one": "golden age",
+    "empire_other": "golden ages"
+  }
+}

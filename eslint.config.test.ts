@@ -225,7 +225,7 @@ describe('engine lint guards', () => {
   });
 
   describe('imports', () => {
-    const uiStoreAndStoragePackages = [
+    const uiStoreStorageAndI18nPackages = [
       'react',
       'react/jsx-runtime',
       'react-dom',
@@ -237,11 +237,13 @@ describe('engine lint guards', () => {
       'zustand',
       'zustand/middleware',
       'idb-keyval',
+      'i18next',
+      'react-i18next',
     ];
 
     it.each(
       ['src/engine/probe.ts', 'src/engine/probe.test.ts'].flatMap((file) =>
-        uiStoreAndStoragePackages.map((specifier) => [specifier, file]),
+        uiStoreStorageAndI18nPackages.map((specifier) => [specifier, file]),
       ),
     )("reject an import of '%s' in %s", async (specifier, file) => {
       const messages = await lintAs(
@@ -322,7 +324,7 @@ describe('engine lint guards', () => {
         'an engine test file',
         'src/engine/probe.test.ts',
         "import '@mui/material';\n",
-        "Engine tests import nothing from react, react-dom, @mui, @emotion, zustand, idb-keyval, so not '@mui/material'.",
+        "Engine tests import nothing from react, react-dom, @mui, @emotion, zustand, idb-keyval, i18next, react-i18next, so not '@mui/material'.",
       ],
     ])(
       'name the package list in %s',

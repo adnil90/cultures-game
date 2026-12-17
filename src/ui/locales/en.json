@@ -1,0 +1,6 @@
+{
+  "language": {
+    "choose": "Choose language"
+  },
+  "amount": "{{count, number}} $t(pack:resource.{{resource}}, {\"count\": {{count}} })"
+}

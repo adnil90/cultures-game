@@ -1,0 +1,25 @@
+{
+  "title": "Kulturer",
+  "resource": {
+    "materials": "pengar",
+    "materials_one": "pengar",
+    "materials_other": "pengar",
+    "population": "befolkning",
+    "population_one": "befolkning",
+    "population_other": "befolkning",
+    "progress": "teknik",
+    "progress_one": "teknik",
+    "progress_other": "teknik",
+    "goods": "handel",
+    "goods_one": "handel",
+    "goods_other": "handel"
+  },
+  "state": {
+    "barbarian": "uppgång",
+    "barbarian_one": "uppgång",
+    "barbarian_other": "uppgångar",
+    "empire": "guldålder",
+    "empire_one": "guldålder",
+    "empire_other": "guldåldrar"
+  }
+}
